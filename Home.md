@@ -1,3 +1,5 @@
+#Icon Naming Specification
+
 This is based on the [freedesktop.org Icon Naming Specification](https://specifications.freedesktop.org/icon-naming-spec/icon-naming-spec-latest.html) and aims to document all the icon names provided by elementary icons and their purpose.
 
 ## Fallback Naming
